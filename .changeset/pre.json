@@ -99,7 +99,8 @@
     "@ai-sdk/harness-claude-code": "0.0.0",
     "@ai-sdk/harness-codex": "0.0.0",
     "@ai-sdk/harness-pi": "0.0.0",
-    "@ai-sdk/workflow-harness": "0.0.0"
+    "@ai-sdk/workflow-harness": "0.0.0",
+    "@ai-sdk/harness-opencode": "0.0.0"
   },
   "changesets": [
     "0000-otel-invalid-array-attributes",
@@ -337,6 +338,7 @@
     "ilckb-kktyk-prxzc",
     "itchy-cooks-sparkle",
     "itchy-frogs-sparkle",
+    "khaki-fireants-battle",
     "khaki-lamps-push",
     "koymu-lljbu-oziop",
     "langchain-source-parts",
